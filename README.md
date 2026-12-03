@@ -64,13 +64,10 @@ CHECK footer says so honestly.
 
 ## How the program works
 
-`main.py` (Python 3.13, standard library only) decodes the
-`entry.png.b64` beside it — the entry image held in this repository
-as base64 text, because the image file itself is binary and this
-repository is pushed through a text-only route — and writes the PNG
-to `/output/entry.png` (or `$MAKEFUN_OUTPUT_DIR` when set). The
-decoded bytes are exactly the approved entry image (1024×576,
-116,062 bytes, sha256
+`main.py` (Python 3.13, standard library only) copies the
+`entry.png` beside it, byte for byte, to `/output/entry.png`
+(or `$MAKEFUN_OUTPUT_DIR` when set). The copied bytes are exactly
+the approved entry image (1024×576, 116,062 bytes, sha256
 `a77e0702a767796d873f8dd8aebd2292be8cb78c6805e836df11c06e17254c20`).
 No network, no randomness, no timestamps: two runs write identical
 bytes. It also prints a warning on stderr if the image is past the
