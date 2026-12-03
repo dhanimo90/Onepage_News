@@ -1,5 +1,9 @@
 # Onepage News — Sum up 3 December's world news in one image
 
+[![make.fun](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/dhanimo90/Onepage_News/rank.svg)](https://make.fun/bounty/news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/dhanimo90/Onepage_News/reward.svg)](https://make.fun/bounty/news-image-20261203)
+
 Entry for the make.fun bounty **"Sum up 3 December's world news in one image"**
 ([news-image-20261203](https://make.fun/bounty/news-image-20261203), $100, 50 places paid,
 entries close Sat 5 December 2026, 00:00 UTC).
